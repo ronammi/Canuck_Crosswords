@@ -6,3 +6,5 @@ American-style crosswords with Canadian content. Each crossword aims to include 
     These crossword puzzles may be played for personal use. Republishing,
     distributing, or adapting any puzzle requires the copyright owner’s
     permission.
+
+    Enquiries: cx-words@protonmail.com
