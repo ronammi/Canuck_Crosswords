@@ -1,6 +1,6 @@
 Canuck Crosswords
 
-American-style crosswords with Canadian content.Easy to moderate difficulty.
+American-style crosswords with Canadian content. Easy to moderate difficulty.
 
 © 2026 Ron Ammirante. All rights reserved.<br>
     These crossword puzzles may be played for personal use. Republishing,
